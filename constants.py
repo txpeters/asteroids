@@ -7,6 +7,7 @@ LINE_WIDTH = 2 # width of player's ship and asteroid lines
 
 PLAYER_RADIUS = 20 # radius of the player's ship
 PLAYER_SHOOT_SPEED = 500
+PLAYER_SHOT_COOLDOWN_SECONDS = 0.3
 PLAYER_SPEED = 200
 PLAYER_TURN_SPEED = 300
 
